@@ -84,13 +84,13 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     return true;
 }
 
-bool get_hold_on_other_key_press(uint16_t keycode, keyrecord_t *record) {
+bool get_permissive_hold(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
         case MT(MOD_RSFT, KC_SLSH):
             // Immediately select the hold action when another key is pressed.
             return true;
         default:
-            // Do not select the hold action when another key is pressed.
+            // Do not select the hold action when another key is tapped.
             return false;
     }
 }
