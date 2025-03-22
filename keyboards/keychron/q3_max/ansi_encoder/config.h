@@ -16,7 +16,7 @@
 
 #pragma once
 
-#define TAPPING_TERM 200
+#define TAPPING_TERM 250
 #define QUICK_TAP_TERM 150
 #define PERMISSIVE_HOLD_PER_KEY
 
