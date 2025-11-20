@@ -33,15 +33,24 @@ You will get a `.bin` file as a result.
 ```
 $ docker run --rm -it --privileged -v /dev:/dev -w /qmk_firmware -v /Users/sjun/src/qmk_firmware:/qmk_firmware -e ALT_GET_KEYBOARDS=true ghcr.io/qmk/qmk_cli bash
 
-# /usr/bin/python3 -m pip install -r /qmk_firmware/requirements.txt
+# python3 -m pip install -r /qmk_firmware/requirements.txt
 
 # make keychron/q3_max/ansi_encoder:via
 ```
 
 ## Flashing
 
-Use the QMK Toolbox, which can be installed by brew.
-Check out the output of the `make` command to find the `.bin` file.
+1. Launch the QMK Toolbox.
+   You can install it using `brew`.
+2. Open `/Users/sjun/src/qmk_firmware/.build/keychron_q3_max_ansi_encoder_via.bin`.
+   You can figure out the path from the output of `make`.
+3. Put the keyboard in the boot loader mode.
+   You can do it by plugging the USB cable to the keyboard while holding down the ESC key.
+4. Press `Flash` in the QMK Toolbox app.
 
-Flashing can be done when the keyboard is in the boot loader mode.
-To do so, press and hold `ESC` while plugging the cable into the keyboard.
+## Post-Flashing
+
+1. Open https://usevia.app/ in a browser.
+2. Load a layout.
+   You can find the latest layout saved in `~/Documents`.
+3. Go to `LIGHTING` and adjust light settings.
