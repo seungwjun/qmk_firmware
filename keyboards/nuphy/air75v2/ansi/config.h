@@ -24,7 +24,7 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 #endif
 
 #define DYNAMIC_KEYMAP_MACRO_DELAY 8
-#define TAPPING_TERM 200
+#define TAPPING_TERM 300
 #define TAP_CODE_DELAY 8
 
 #define DEVICE_MODE_PIN C0
@@ -74,7 +74,7 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 
 #define WAIT_US_TIMER GPTD14
 
-#define RGB_MATRIX_DEFAULT_MODE RGB_MATRIX_CYCLE_LEFT_RIGHT
+#define RGB_MATRIX_DEFAULT_MODE RGB_MATRIX_SOLID_COLOR
 #define RGB_DEFAULT_COLOR 168
 
 #define NUPHY_BLE_NAME "NuPhy Air75 V2"
@@ -87,12 +87,12 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 #define DEFAULT_CAPS_INDICATOR_TYPE CAPS_INDICATOR_SIDE
 #define DEFAULT_BATTERY_INDICATOR_BRIGHTNESS 100
 #define DEFAULT_LIGHT_CUSTOM_KEYS 0
-#define DEFAULT_SIDE_MODE 0
+#define DEFAULT_SIDE_MODE 2
 #define DEFAULT_SIDE_BRIGHTNESS 3
 #define DEFAULT_SIDE_SPEED 2
 #define DEFAULT_SIDE_RGB 1
 #define DEFAULT_SIDE_COLOR 0
-#define DEFAULT_AMBIENT_MODE 0
+#define DEFAULT_AMBIENT_MODE 2
 #define DEFAULT_AMBIENT_BRIGHTNESS 3
 #define DEFAULT_AMBIENT_SPEED 2
 #define DEFAULT_AMBIENT_RGB 1

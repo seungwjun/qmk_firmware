@@ -8,3 +8,5 @@ CUSTOM_MATRIX = lite
 SRC += matrix.c
 
 SLEEP_LED_ENABLE = no
+
+DYNAMIC_TAPPING_TERM_ENABLE = yes
